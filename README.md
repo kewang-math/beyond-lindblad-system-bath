@@ -85,7 +85,6 @@ The main dependencies are:
 * `matplotlib`
 * `tqdm`
 * `quimb`
-* `jupyter`
 
 ## Running the notebooks
 
