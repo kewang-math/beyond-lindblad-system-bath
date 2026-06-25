@@ -12,7 +12,7 @@ The main goal is to study the behavior of the full induced system-bath interacti
 ## Repository structure
 
 ```text
-Interaction-BeyondLindblad/
+beyond-lindblad-system-bath/
 ├── README.md
 ├── hamiltonians.py
 ├── channels.py
