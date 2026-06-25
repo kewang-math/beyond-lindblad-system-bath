@@ -75,7 +75,7 @@ The notebook `annni_ground_dynamics.ipynb` studies ground state preparation for 
 The code uses Python together with standard scientific computing packages:
 
 ```bash
-pip install numpy scipy matplotlib tqdm quimb jupyter
+pip install numpy scipy matplotlib tqdm quimb 
 ```
 
 The main dependencies are:
