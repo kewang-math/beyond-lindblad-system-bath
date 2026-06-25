@@ -92,8 +92,7 @@ The main dependencies are:
 Clone the repository:
 
 ```bash
-git clone https://github.com/kewang-math/Interaction-BeyondLindblad.git
-cd Interaction-BeyondLindblad
+git clone https://github.com/kewang-math/beyond-lindblad-system-bath.git
 ```
 
 Install the dependencies:
